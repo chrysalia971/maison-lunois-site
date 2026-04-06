@@ -1,0 +1,32 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@theme {
+  --color-background: #0A0A0A;
+  --color-surface: #131313;
+  --color-surface-low: #1C1B1B;
+  --color-surface-lowest: #0E0E0E;
+  --color-surface-container: #201F1F;
+  --color-primary: #B8956A;
+  --color-on-surface: #E5E2E1;
+  --color-outline-variant: #4E453B;
+  --font-headline: var(--font-noto-serif), "Noto Serif", serif;
+  --font-body: var(--font-inter), "Inter", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-on-surface);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
